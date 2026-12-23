@@ -103,14 +103,188 @@ footer {
 @media(max-width:600px) {
   header { justify-content: center; }
   nav { text-align: center; }
-  nav a { margin: 5px; display: inline-block; }
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vinothini T | AIML Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #e5eaf5;
+  line-height: 1.7;
+}
+
+header {
+  background: #111c33;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #60a5fa;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+section {
+  padding: 65px 9%;
+  scroll-margin-top: 75px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 60px);
+  margin: 12px 0;
+}
+
+.blue {
+  color: #60a5fa;
+}
+
+.hero p, .card p {
+  color: #b7c4d9;
+  max-width: 700px;
+}
+
+.subtitle {
+  color: #60a5fa;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px 10px 0 0;
+  padding: 11px 22px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #60a5fa;
+  color: #93c5fd;
+}
+
+h2 {
+  color: #60a5fa;
+  margin-bottom: 22px;
+  font-size: 29px;
+}
+
+.card {
+  background: #17243b;
+  padding: 23px;
+  border-radius: 12px;
+  margin: 15px 0;
+  border: 1px solid #293b59;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: #1d3558;
+  padding: 9px 15px;
+  border-radius: 7px;
+  color: #bfdbfe;
+}
+
+.contact-links a {
+  display: inline-block;
+  margin: 8px 12px 8px 0;
+  color: #93c5fd;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-links a:hover {
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111c33;
+  color: #9caec8;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    margin: 5px;
+    display: inline-block;
+  }
+
+  section {
+    padding: 48px 7%;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">Vinothini.</div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -121,79 +295,167 @@ footer {
   </nav>
 </header>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
+
   <p class="blue">HELLO, WELCOME TO MY PORTFOLIO</p>
+
   <h1>I'm <span class="blue">Vinothini</span></h1>
-  <h2>Aspiring AI & ML Engineer</h2>
+
+  <h2 class="subtitle">
+    B.Tech AIML Student | Aspiring AI/ML Engineer
+  </h2>
+
   <p>
-    B.Tech Artificial Intelligence and Machine Learning student
-    passionate about technology, programming and learning
-    innovative solutions to real-world problems.
+    I am a passionate Artificial Intelligence and Machine
+    Learning student interested in programming, emerging
+    technologies and developing my technical skills.
+    I enjoy learning new concepts and exploring innovative
+    technology solutions.
   </p>
-  <a class="btn" href="#about">Explore My Portfolio</a>
+
+  <a href="#about" class="btn">Explore My Portfolio</a>
+
+  <a href="#contact" class="btn btn-outline">Contact Me</a>
+
 </section>
 
-<section class="about" id="about">
+<!-- ABOUT -->
+
+<section id="about">
+
   <h2>About Me</h2>
+
   <div class="card">
+
     <p>
-      I am a B.Tech Artificial Intelligence and Machine Learning
-      student at IFET College of Engineering. I am interested
-      in Artificial Intelligence, Machine Learning and software
-      development. I enjoy learning new technologies,
-      participating in technical activities and improving
-      my problem-solving skills.
+      I am currently pursuing my Bachelor of Technology
+      in Artificial Intelligence and Machine Learning
+      at IFET College of Engineering.
+
+      I am interested in Artificial Intelligence,
+      Machine Learning and Software Development.
+
+      I continuously work on improving my programming
+      knowledge, communication skills and problem-solving
+      abilities. I am enthusiastic about learning new
+      technologies and growing as an aspiring engineer.
     </p>
+
   </div>
+
 </section>
+
+<!-- EDUCATION -->
 
 <section id="education">
+
   <h2>Education</h2>
+
   <div class="card">
+
     <h3>B.Tech – Artificial Intelligence and Machine Learning</h3>
+
     <p>IFET College of Engineering</p>
+
     <p>2025 – 2029</p>
+
+    <p>Panruti, Tamil Nadu, India</p>
+
   </div>
+
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
+
   <h2>Technical Skills</h2>
+
   <div class="skills">
+
     <span>Python</span>
     <span>Java</span>
     <span>C Programming</span>
     <span>HTML</span>
     <span>CSS</span>
     <span>Artificial Intelligence</span>
-    <span>Machine Learning – Basics</span>
-    <span>Git & GitHub</span>
+    <span>Machine Learning - Basics</span>
+    <span>Git</span>
+    <span>GitHub</span>
+
   </div>
+
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
-  <h2>My Projects</h2>
+
+  <h2>Projects</h2>
+
   <div class="card">
-    <h3>Projects Portfolio</h3>
+
+    <h3>Project Showcase</h3>
+
     <p>
-      My completed academic and personal projects
-      will be showcased here with their technologies
-      and GitHub repositories.
+      I am currently developing my technical knowledge
+      and working towards building practical projects
+      in Artificial Intelligence, Machine Learning
+      and Software Development.
+
+      Completed projects will be showcased here
+      as they become available.
     </p>
+
   </div>
+
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
-  <h2>Contact Me</h2>
+
+  <h2>Let's Connect</h2>
+
   <div class="card">
-    <p>Email: Add your professional email</p>
-    <p>LinkedIn: Add your LinkedIn profile URL</p>
-    <p>GitHub: Add your GitHub profile URL</p>
+
+    <p>
+      Feel free to connect with me through the
+      following platforms.
+    </p>
+
+    <div class="contact-links">
+
+      <a href="mailto:vinogeetha610@gmail.com">
+        Email Me
+      </a>
+
+      <a href="https://www.linkedin.com/in/vinothini-t-68a75b3a8"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn Profile
+      </a>
+
+      <a href="https://github.com/VINOTHINI-T"
+         target="_blank" rel="noopener noreferrer">
+        GitHub Profile
+      </a>
+
+    </div>
+
   </div>
+
 </section>
 
 <footer>
-  © 2026 Vinothini | Personal Portfolio
+
+  <p>© 2026 Vinothini T | Personal Portfolio</p>
+
+  <p>Designed with passion for technology.</p>
+
 </footer>
 
 </body>
 </html>
+
